@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ada Sesuatu Buat Kamu... ❤️</title>
+    <style>
+        /* Gaya dasar halaman */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffe6e6; /* Warna latar pink pastel */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            overflow: hidden; /* Mencegah scroll */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        /* Pengaturan Slide */
+        .slide {
+            display: none; /* Sembunyikan semua slide secara default */
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            animation: fadeIn 1s ease-in-out;
+            position: absolute; /* Menghindari penumpukan elemen saat transisi */
+        }
+
+        /* Slide yang aktif akan ditampilkan */
+        .slide.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #ff4d4d;
+            margin-bottom: 10px;
+            padding: 0 20px;
+        }
+
+        p {
+            color: #555;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            padding: 0 20px;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+
+        /* Gaya Tombol */
+        button {
+            padding: 12px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            background-color: #ff4d4d;
+            color: white;
+            margin-top: 10px;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        button:hover {
+            background-color: #ff3333;
+        }
+
+        /* Kontainer khusus untuk tombol Nembak */
+        .button-container {
+            position: relative;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            height: 50px;
+            margin-top: 20px;
+        }
+
+        #btn-mau {
+            background-color: #ff4d4d;
+            color: white;
+        }
+
+        #btn-gak {
+            background-color: #ffffff;
+            color: #ff4d4d;
+            border: 2px solid #ff4d4d;
+            position: absolute;
+            left: 55%; 
+        }
+
+        .gif-container {
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 200px; /* Atur tinggi kontainer agar konsisten */
+        }
+
+        .gif-container img {
+            max-width: 80%;
+            max-height: 100%;
+            border-radius: 15px;
+            object-fit: contain; /* Memastikan gambar tidak terpotong */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SLIDE 1: Pembukaan (Kelopak mawar jatuh) -->
+    <div id="slide-1" class="slide active">
+        <div class="gif-container">
+            <!-- URL GIF: Kelopak mawar merah lembut jatuh -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3UyY2gzN2Jwd3B0OXBwZTI5ZDNvdmpoMjBpcWw4OXd5NXdqcWs0OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HSCZMUa1ao17h7l5mg/giphy.gif" alt="Hati yang lembut">
+        </div>
+        <h1>Halooo, enjel 👋❤️</h1>
+        <p>Sebelumnya, mau mengucapkan makasih ya udah mau buka link ini. Ada beberapa hal yang pengen banget aku sampein ke kamu.</p>
+        <button onclick="lanjutSlide(1, 2)">Lanjut</button>
+    </div>
+
+    <!-- SLIDE 2: Pesan Pertama (Siluet tangan bergandengan di pantai) -->
+    <div id="slide-2" class="slide">
+        <div class="gif-container">
+            <!-- URL GIF: Siluet tangan bergandengan di pantai saat matahari terbenam -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bHVreTF1bGVobG1tNHI1NDhiOGM3aGptdDJvc3V5amliZjV2NDY2YSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/5D1NCyEKJTQRqSws8p/giphy.gif" alt="Siluet cinta">
+        </div>
+        <h1>Jujur aja...</h1>
+        <p>Awalnya aku ragu mau ngomong ini, tapi aku ngerasa kalau dipendam terus rasanya nggak enak. Semenjak kita deket, sering ngobrol di whatsapp ya walau jarang ketemu langsung.</p>
+        <button onclick="lanjutSlide(2, 3)">Lanjut</button>
+    </div>
+
+    <!-- SLIDE 3: Pesan Kedua (Balon hati terbang) -->
+    <div id="slide-3" class="slide">
+        <div class="gif-container">
+            <!-- URL GIF: Sekumpulan balon berbentuk hati merah dan pink terbang -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3FxOTIxbW83b2cybHQ4bGwxZ2tycnppcDN0cmc5bXFieTdjczRsayZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/IVK6xNBpEAHYyOdghk/giphy.gif" alt="Balon hati">
+        </div>
+        <h1>Kamu itu spesial ✨</h1>
+        <p>Aku suka banget kalau kita lagi ngobrol. Senyum kamu, cara kamu cerita, semuanya bikin aku ngerasa nyaman banget di deket kamu.</p>
+        <button onclick="lanjutSlide(3, 4)">Lanjut</button>
+    </div>
+
+    <!-- SLIDE 4: Pertanyaan Utama (Beruang saling menunjuk dengan hati berdetak) -->
+    <div id="slide-4" class="slide">
+        <div class="gif-container">
+            <!-- URL GIF: Sepasang beruang kartun imut saling menunjuk dengan hati yang berdetak -->
+            <img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" alt="Beruang cinta">
+        </div>
+        <h1>Jadi intinya... ❤️</h1>
+        <p>Aku sayang sama kamu. will you be my girlfriend?</p>
+        <div class="button-container">
+            <button id="btn-mau" onclick="terima()">Mau! 🥰</button>
+            <button id="btn-gak" onmouseover="kabur()" ontouchstart="kabur()">Gak 😭</button>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: Halaman Sukses (Berpelukan dengan kembang api hati) -->
+    <div id="slide-5" class="slide">
+        <div class="gif-container">
+            <!-- URL GIF: Dua karakter kartun berpelukan erat dengan kembang api berbentuk hati meledak -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2JxeXhzc2l0MDF6YXN3ajlsNjM4dTdhazgwZHEzcmZhZXdwZjA3aSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/JHxzdprX2FItgcpct5/giphy.gif" alt="Berpelukan erat">
+        </div>
+        <h1>Yeyyy! 🎉❤️</h1>
+        <p>Makasih yaa! Aku janji bakal berusaha terus bikin kamu bahagia. <br>I Love You!</p>
+    </div>
+
+    <script>
+        // Fungsi untuk pindah dari satu slide ke slide berikutnya
+        function lanjutSlide(slideSekarang, slideBerikutnya) {
+            document.getElementById('slide-' + slideSekarang).classList.remove('active');
+            document.getElementById('slide-' + slideBerikutnya).classList.add('active');
+        }
+
+        // Logika agar tombol "Gak" menghindar dari kursor/sentuhan
+        function kabur() {
+            const btnGak = document.getElementById("btn-gak");
+            
+            // Mengambil ukuran layar
+            const windowWidth = window.innerWidth;
+            const windowHeight = window.innerHeight;
+            
+            // Mengambil ukuran tombol
+            const btnWidth = btnGak.offsetWidth;
+            const btnHeight = btnGak.offsetHeight;
+            
+            // Menghitung posisi acak baru agar tidak keluar dari layar
+            const randomX = Math.floor(Math.random() * (windowWidth - btnWidth));
+            const randomY = Math.floor(Math.random() * (windowHeight - btnHeight));
+            
+            // Memindahkan tombol
+            btnGak.style.position = "fixed";
+            btnGak.style.left = randomX + "px";
+            btnGak.style.top = randomY + "px";
+        }
+
+        // Logika ketika tombol "Mau" diklik
+        function terima() {
+            lanjutSlide(4, 5);
+            
+            // Opsional: Hapus tanda '//' di bawah ini untuk langsung kirim pesan otomatis ke WhatsApp
+            // window.location.href = "https://wa.me/6281234567890?text=Iyaaa,%20aku%20mau%20jadi%20pacar%20kamu!%20%E2%9D%A4%EF%B8%8F";
+        }
+    </script>
+</body>
+</html>
